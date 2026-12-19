@@ -13,14 +13,15 @@ This repo is my attempt to understand **Level-of-Token Diffusion** (Nakayama et 
 ## Contents
 
 - [Why I made this](#why-i-made-this)
-- [The paper in one minute](#the-paper-in-one-minute)
+- [Summary of the paper](#summary-of-the-paper)
 - [What I built](#what-i-built)
 - [Repository guide](#repository-guide)
 - [Results](#results)
+- [Applications](#applications)
 - [Main takeaways](#main-takeaways)
 - [What didn't work, and what I didn't do](#what-didnt-work-and-what-i-didnt-do)
 - [What I learned](#what-i-learned)
-- [Credits and citation](#credits-and-citation)
+- [Credits and Citation](#credits-and-citation)
 
 ## Why I made this
 
