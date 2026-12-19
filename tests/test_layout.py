@@ -1,8 +1,8 @@
 import pytest
 import torch
-import layout as L
-from config import Config
-from layout import Layout, Rect
+import LoT_Implementation.src.layout as L
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.layout import Layout, Rect
 
 def rect_covering(layout: Layout, r: int, c: int):
     for rc in layout.rects:

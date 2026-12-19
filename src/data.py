@@ -3,7 +3,7 @@ from torchvision import datasets
 import math
 import torch.nn.functional as F
 
-from config import Config
+from LoT_Implementation.src.config import Config
 
 """
 Using MNIST dataset
@@ -103,7 +103,7 @@ def gaussian_blur(x, sigma):
 
 @torch.no_grad()
 def render_bokeh(image, depth, focal_depth, r_target):
-    from layout import blur_radius_field
+    from LoT_Implementation.src.layout import blur_radius_field
     
     B, C, H, W = image.shape
     radius = torch.stack([blur_radius_field(depth[i], focal_depth, r_target) for i in range(B)]) # blur radius per pixel
@@ -124,7 +124,7 @@ def render_bokeh(image, depth, focal_depth, r_target):
     return (1 - frac[:, None]) * a + frac[:, None] * b
 
 if __name__ == "__main__":
-    from utils import save_image_grid
+    from LoT_Implementation.src.utils import save_image_grid
 
     cfg = Config()
     sampler = CanvasSampler(cfg)

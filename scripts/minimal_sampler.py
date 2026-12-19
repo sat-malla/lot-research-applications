@@ -1,6 +1,6 @@
 import torch
-from train import load_checkpoint
-from utils import pick_device, save_image_grid
+from LoT_Implementation.src.train import load_checkpoint
+from LoT_Implementation.src.utils import pick_device, save_image_grid
 
 device = pick_device()
 model, _, _, cfg = load_checkpoint("results/baseline.pt", "baseline", device)

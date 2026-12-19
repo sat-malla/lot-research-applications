@@ -1,7 +1,7 @@
 import pytest
 import torch
 
-import flow
+import LoT_Implementation.src.flow as flow
 
 def test_x0_roundtrip():
     torch.manual_seed(0)

@@ -7,8 +7,8 @@ import matplotlib.pyplot as plt
 import polars as pl
 from pathlib import Path
 
-from config import Config
-import layout as L
+from LoT_Implementation.src.config import Config
+import LoT_Implementation.src.layout as L
 from app_utils import coarsen_and_restore, psnr
 
 @dataclass

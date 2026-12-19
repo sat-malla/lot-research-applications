@@ -6,13 +6,13 @@ run layout-controllability test
 import argparse
 import polars as pl
 import torch
-import flow
-import layout as L
-import metrics
-from config import Config
-from data import CanvasSampler
-from train import MODES, load_checkpoint, make_scale_map, predict_velocity
-from utils import Timer, pick_device, seed_everything
+import LoT_Implementation.src.flow as flow
+import LoT_Implementation.src.layout as L
+import LoT_Implementation.src.metrics as metrics
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.data import CanvasSampler
+from LoT_Implementation.src.train import MODES, load_checkpoint, make_scale_map, predict_velocity
+from LoT_Implementation.src.utils import Timer, pick_device, seed_everything
 
 BUDGETS = [1.0, 0.75, 0.5, 0.35, 0.25]
 

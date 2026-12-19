@@ -1,10 +1,10 @@
 import torch
-import layout as L
-import metrics
-from budget_sweep import layout_for_region, sample_images
-from data import CanvasSampler
-from train import load_checkpoint
-from utils import pick_device, save_image_grid
+import LoT_Implementation.src.layout as L
+import LoT_Implementation.src.metrics as metrics
+from LoT_Implementation.src.budget_sweep import layout_for_region, sample_images
+from LoT_Implementation.src.data import CanvasSampler
+from LoT_Implementation.src.train import load_checkpoint
+from LoT_Implementation.src.utils import pick_device, save_image_grid
 
 device = pick_device()
 mode = "lot_asym"

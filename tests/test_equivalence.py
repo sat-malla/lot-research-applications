@@ -4,11 +4,11 @@ Phase 4 tests. Run: pytest tests/test_equivalence.py -v
 import pytest
 import torch
 
-import layout as L
-import tokens
-from config import Config
-from layout import Rect
-from model import BaselineDiT, LotDiT
+import LoT_Implementation.src.layout as L
+import LoT_Implementation.src.tokens as tokens
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.layout import Rect
+from LoT_Implementation.src.model import BaselineDiT, LotDiT
 
 def test_patchify_place_roundtrip():
     torch.manual_seed(0)

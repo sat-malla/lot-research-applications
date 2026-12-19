@@ -1,10 +1,10 @@
 import sys
 import torch
-import flow
-from config import Config
-from data import CanvasSampler
-from model import BaselineDiT
-from utils import save_image_grid
+import LoT_Implementation.src.flow as flow
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.data import CanvasSampler
+from LoT_Implementation.src.model import BaselineDiT
+from LoT_Implementation.src.utils import save_image_grid
 
 device = torch.device(sys.argv[1] if len(sys.argv) > 1 else "cpu")   # run once with cpu, once with mps
 torch.manual_seed(0)

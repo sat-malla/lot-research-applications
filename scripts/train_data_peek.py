@@ -1,6 +1,6 @@
-from config import Config
-from data import CanvasSampler
-from utils import save_image_grid
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.data import CanvasSampler
+from LoT_Implementation.src.utils import save_image_grid
 
 cfg = Config(canvas_size=32, digit_size=16, min_region=16, max_region=24)
 b = CanvasSampler(cfg).sample_batch(16)

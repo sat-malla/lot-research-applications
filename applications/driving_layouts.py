@@ -8,7 +8,7 @@ import torch
 import torch.nn.functional as F
 from torchvision.io import read_image, ImageReadMode
 
-import layout as L
+import LoT_Implementation.src.layout as L
 from applications.app_utils import coarsen_and_restore, psnr
 
 CLASS_LEVELS = {
@@ -159,6 +159,6 @@ def analyze_frames(root, split, cfg, max_figs=10, limit=None):
     return table        
 
 if __name__ == "__main__":
-    from config import Config
+    from LoT_Implementation.src.config import Config
     cfg = Config(canvas_size=256, patch=8)
     analyze_frames("data/CamVid", "train", cfg, limit=20) 

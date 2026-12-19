@@ -3,9 +3,9 @@ from typing import Any
 import torch
 import torch.nn as nn
 
-from config import Config
-from layout import Layout
-from tokens import ExtentHeads, ExtentTokenizer, sincos_pos_embed_2d
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.layout import Layout
+from LoT_Implementation.src.tokens import ExtentHeads, ExtentTokenizer, sincos_pos_embed_2d
 
 class TimestepEmbedder(nn.Module):
     def __init__(self, width, freq_dim=256):

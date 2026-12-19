@@ -1,10 +1,10 @@
 import torch
-import flow
+import LoT_Implementation.src.flow as flow
 
-from config import Config
-from data import CanvasSampler
-from model import BaselineDiT
-from utils import pick_device
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.data import CanvasSampler
+from LoT_Implementation.src.model import BaselineDiT
+from LoT_Implementation.src.utils import pick_device
 
 cfg, device = Config(), pick_device()
 model = BaselineDiT(cfg).to(device)

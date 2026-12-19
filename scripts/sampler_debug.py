@@ -1,8 +1,8 @@
 import torch
-import flow
-from data import CanvasSampler
-from train import load_checkpoint
-from utils import pick_device, save_image_grid
+import LoT_Implementation.src.flow as flow
+from LoT_Implementation.src.data import CanvasSampler
+from LoT_Implementation.src.train import load_checkpoint
+from LoT_Implementation.src.utils import pick_device, save_image_grid
 
 device = pick_device()
 model, _, _, cfg = load_checkpoint("results/baseline.pt", "baseline", device)

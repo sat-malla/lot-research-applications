@@ -8,8 +8,8 @@ One linear head per extent w/ asymmetric velocity for all cells in rectangle
 import math
 import torch
 import torch.nn as nn
-from config import Config
-from layout import Layout, Rect
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.layout import Layout, Rect
 
 def patchify_rect(x: torch.Tensor, rect: Rect, patch: int) -> torch.Tensor:
     """

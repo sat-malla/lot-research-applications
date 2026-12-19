@@ -3,8 +3,8 @@ LoT layout - partitions grid into rectangles as individual tokens
 """
 from dataclasses import dataclass
 from typing import NamedTuple
-from config import Config
-from data import CanvasSampler
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.data import CanvasSampler
 
 import torch
 import torch.nn.functional as F

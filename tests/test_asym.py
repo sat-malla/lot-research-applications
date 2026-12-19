@@ -6,11 +6,11 @@ The first few use real canvases (MNIST), so run check_setup.py once first so the
 import pytest
 import torch
 
-import asym
-import layout as L
-import tokens
-from config import Config
-from data import CanvasSampler
+import LoT_Implementation.src.asym as asym
+import LoT_Implementation.src.layout as L
+import LoT_Implementation.src.tokens as tokens
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.data import CanvasSampler
 
 
 @pytest.fixture(scope="module")

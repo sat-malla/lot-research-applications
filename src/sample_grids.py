@@ -1,11 +1,11 @@
 import torch
 import matplotlib.pyplot as plt
 
-import layout as L
-from budget_sweep import layout_for_region, sample_images
-from data import CanvasSampler
-from train import load_checkpoint
-from utils import pick_device, save_image_grid
+import LoT_Implementation.src.layout as L
+from LoT_Implementation.src.budget_sweep import layout_for_region, sample_images
+from LoT_Implementation.src.data import CanvasSampler
+from LoT_Implementation.src.train import load_checkpoint
+from LoT_Implementation.src.utils import pick_device, save_image_grid
 
 device = pick_device()
 labels = torch.arange(10).repeat(2).to(device) # 2 sets of digits 0-9

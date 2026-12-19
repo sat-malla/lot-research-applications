@@ -3,9 +3,9 @@ import torch
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-from config import Config
-from model import DiTBlock
-from utils import Timer, pick_device
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.model import DiTBlock
+from LoT_Implementation.src.utils import Timer, pick_device
 
 os.makedirs("results/figures", exist_ok=True)
 sns.set_theme(style="whitegrid")

@@ -6,18 +6,18 @@ Training for all 3 models:
 
 """
 from dataclasses import asdict
-from config import Config
-from model import BaselineDiT, LotDiT
-from utils import count_params, pick_device, seed_everything
-from data import CanvasSampler, render_bokeh
-from tokens import ExtentTokenizer
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.model import BaselineDiT, LotDiT
+from LoT_Implementation.src.utils import count_params, pick_device, seed_everything
+from LoT_Implementation.src.data import CanvasSampler, render_bokeh
+from LoT_Implementation.src.tokens import ExtentTokenizer
 
 import torch
-import flow
+import LoT_Implementation.src.flow as flow
 import argparse
 import os
-import layout as L
-import asym
+import LoT_Implementation.src.layout as L
+import LoT_Implementation.src.asym as asym
 import math
 import csv
 import time

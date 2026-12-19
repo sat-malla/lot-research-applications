@@ -4,10 +4,10 @@ import matplotlib.pyplot as plt
 from matplotlib.widgets import Slider, Button
 from torchvision.utils import make_grid
 
-import layout as L
-from budget_sweep import layout_for_region, sample_images
-from train import load_checkpoint
-from utils import pick_device
+import LoT_Implementation.src.layout as L
+from LoT_Implementation.src.budget_sweep import layout_for_region, sample_images
+from LoT_Implementation.src.train import load_checkpoint
+from LoT_Implementation.src.utils import pick_device
 
 device = pick_device()
 MODES = ("baseline", "lot_asym", "lot_direct")

@@ -8,10 +8,10 @@ Evaluation metrics:
 import torch
 import torch.nn as nn
 import torch.optim as optim
-from config import Config
+from LoT_Implementation.src.config import Config
 from pathlib import Path
-from data import CanvasSampler
-import flow
+from LoT_Implementation.src.data import CanvasSampler
+import LoT_Implementation.src.flow as flow
 
 def make_classifier(cfg: Config) -> nn.Module:
     feat = 64 * (cfg.canvas_size // 8) ** 2

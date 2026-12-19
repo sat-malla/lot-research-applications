@@ -4,9 +4,9 @@ Patch-wise asymmetric flow
 import torch
 import torch.nn.functional as F
 
-from config import Config
-from layout import Layout, Rect
-from tokens import patchify_rect, place_rect
+from LoT_Implementation.src.config import Config
+from LoT_Implementation.src.layout import Layout, Rect
+from LoT_Implementation.src.tokens import patchify_rect, place_rect
 
 def region_pairs(sampler, extent: tuple, cfg: Config, n: int):
     h, w = extent
