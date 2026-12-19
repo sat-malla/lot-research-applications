@@ -110,7 +110,7 @@ I took 54 photos of a desk setup and ran COLMAP, which works out where each came
 
 *One photo, with the texture layout in the middle and the COLMAP-points layout on the right. Both use the same number of tokens.*
 
-![Overlap vs. Chance](results/sfm/sfm_overlap_vs_chance.png)
+![Overlap vs. Chance](results/sfm/overlap_vs_chance.png)
 
 *Each dot is one photo. Up the y-axis is how much the two layouts pick the same squares for small tokens AKA overlap (0.0 is none, 1.0 is identical). Along the x-axis is what random placement of the square tokens would give. The dashed line (y=x line) is no better than random chance.*
 
