@@ -76,13 +76,11 @@ Left to right: the plain model, LoT with all tokens, and LoT with 44% of the tok
 |---|---|---|
 | ![baseline samples](results/figures/samples_baseline_budget1.0.png) | ![LoT full samples](results/figures/samples_lot_asym_budget1.0.png) | ![LoT 44% samples](results/figures/samples_lot_asym_budget0.5.png) |
 
-Baseline Samples: On the baseline model, it reproduces the digits for some of the digits and severely messes up the others.
-LoT Full Samples (no compression): Similar results with baseline.
-LoT Half Samples (half the tokens): Numbers are written in a more fuzzy/ambiguous manner when generated compared to the above samples with no token compression into the transformer.
+Baseline Samples: On the baseline model, it reproduces the digits for some of the digits and severely messes up the others. LoT Full Samples (no compression): Similar results with baseline.
+\LoT Half Samples (half the tokens): Numbers are written in a more fuzzy/ambiguous manner when generated compared to the above samples with no token compression into the transformer.
+\The layouts can only reach certain token counts, so a request for 50% landed on 44%. The numbers below use the counts that were actually reached.
 
-The layouts can only reach certain token counts, so a request for 50% landed on 44%. The numbers below use the counts that were actually reached.
-
-![Accuracy vs Tokens](docs/figures/accuracy_vs_budget.png)
+![Accuracy vs Tokens](results/figures/accuracy_vs_budget.png)
 *Digit accuracy (as judged by the classifier) against the fraction of tokens kept. Faint dots are individual sampling seeds.*
 
 
@@ -98,7 +96,7 @@ The exact numbers are in `results/budget_sweep.csv`.
 
 **Speed.** I timed only the transformer layers, since that is the part LoT shrinks.
 
-![Block Timing](docs/figures/block_time_vs_tokens.png)
+![Block Timing](results/figures/block_time_vs_tokens.png)
 
 At 64 tokens a pass took about 7.8 ms, and at 28 tokens about 3.4 ms. That is about 2.3x faster with about 2.3x fewer tokens. Generating a batch of 64 digits end to end took about 0.27 s for the baseline and 1.5 to 1.8 s for my LoT models at full tokens. My LoT code is not the most optimal, so I wouldn't really lean on this metric to evaluate the method.
 
@@ -108,11 +106,11 @@ At 64 tokens a pass took about 7.8 ms, and at 28 tokens about 3.4 ms. That is ab
 
 I took 54 photos of a desk setup and ran COLMAP, which works out where each camera was and finds spots it can recognize across photos. For each photo, I built layouts with the same token count from three cues: texture, COLMAP's matched points, and a random placement as a floor.
 
-![SFM layout example](docs/figures/sfm_layouts_example.png)
+![SFM layout example](results/sfm/IMG_1525.png)
 
 *One photo, with the texture layout in the middle and the COLMAP-points layout on the right. Both use the same number of tokens.*
 
-![Overlap vs. Chance](docs/figures/sfm_overlap_vs_chance.png)
+![Overlap vs. Chance](results/sfm/sfm_overlap_vs_chance.png)
 
 *Each dot is one photo. Up the y-axis is how much the two layouts pick the same squares for small tokens AKA overlap (0.0 is none, 1.0 is identical). Along the x-axis is what random placement of the square tokens would give. The dashed line (y=x line) is no better than random chance.*
 
@@ -124,7 +122,7 @@ For this application, I found a dataset on Kaggle from the University of Cambrid
 
 CamVid frames come with a label for every pixel (road, sky, car, person, and so on). I chose which classes get small tokens (cars, people, bicycles, etc.) and built layouts from the labels. I compared them with a texture layout and a random layout at the same token count.
 
-![Driving Layouts](docs/figures/driving_layouts_example.png)
+![Driving Layouts](results/driving/0001TP_009210.png)
 
 *Left to right: layout from labels, from texture, and random. All three have 463 tokens.*
 
